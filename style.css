@@ -1,0 +1,118 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+
+    background-image: url("pngtree-a-vibrant-movie-themed-background-with-the-film-reels-camera-and-image_17080149.jpg"); /* your downloaded image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* dark overlay for readability */
+body::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.45);
+    z-index:-1;
+}
+
+.container{
+    text-align:center;
+}
+
+h1{
+    font-size:2.5rem;
+    margin-bottom:20px;
+    color:white;
+    letter-spacing:1px;
+}
+
+.main{
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(6px);
+    padding:40px;
+    border-radius:20px;
+    width:70vw;
+    max-width:750px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.4);
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+#input{
+    width:80%;
+    height:50px;
+    border-radius:30px;
+    border:2px solid #ddd;
+    outline:none;
+    text-align:center;
+    font-size:1.2rem;
+    padding:10px;
+    transition:0.3s;
+}
+
+#input:focus{
+    border-color:#1a1b41;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 35px;
+    font-size:1.2rem;
+    border:none;
+    border-radius:30px;
+    background:#1a1b41;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#3436a0;
+    transform:scale(1.05);
+}
+
+.hidden{
+    display:none;
+}
+
+.box{
+    margin-top:30px;
+    display:flex;
+    gap:30px;
+    align-items:center;
+    justify-content:center;
+    background:#f5f5f5;
+    border-radius:20px;
+    padding:25px;
+    width:100%;
+}
+
+.select1{
+    text-align:left;
+    font-size:1.2rem;
+    line-height:1.6;
+}
+
+.select1 h2{
+    margin-bottom:10px;
+}
+
+.select2 img{
+    width:220px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
